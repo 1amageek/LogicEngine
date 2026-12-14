@@ -42,7 +42,7 @@ resource exhaustion and cancellation cannot become completed results.
 
 The manifest selects exact public HTTPS revisions of CircuiteFoundation,
 LogicDesign, TimingEngine and PDKKit. Their current identities and qualification
-boundary are owned by [the package design](DESIGN.md#current-simulation-parameter-dependency-alignment).
+boundary are owned by [the package design](DESIGN.md#public-timing-and-pdk-dependencies-for-transient-sampling).
 The historical pin-only successor to public `3b3db10ddd8aa4cfb0e938da6644999f1feba5bb` aligned
 TimingEngine `bc88162612c089c66d1a4022230d23958a7738c0` and PDKKit
 `2c35305fd943174b98009368cf0481f3b308718f`, preserving every implementation,
@@ -81,9 +81,9 @@ external tools and model/PDK inputs retain their own licenses and notices; this
 license does not relicense third-party materials.
 
 
-## Current simulation-parameter dependency floor
+## Historical simulation-parameter dependency floor
 
-The [current dependency contract](DESIGN.md#current-simulation-parameter-dependency-alignment)
+The [historical dependency contract](DESIGN.md#historical-simulation-parameter-dependency-alignment)
 selects PDKKit `1bd686f8a4b47a90ef136b5f7dbcca7390971b8e`, TimingEngine `812036ecfcbbefdb784be344c8a1087c7eec8766`.
 Its CoreSpice source is `82eb35e8bc57402880db3529c8a1dc2045349d87`; CF `5f132c58` and SDK `1.2.0` remain fixed.
 Source behavior is retained; final Physical integration owns new consumer execution.
@@ -91,4 +91,4 @@ Source behavior is retained; final Physical integration owns new consumer execut
 
 ## Controlled reload qualification
 
-The [controlled public-floor contract](DESIGN.md#controlled-reload-on-the-stable-public-floor) owns the exact current dependency selectors and finite qualification scope. The additive API retains the original accountant, proof and STA authority; existing CLI commands keep their legacy contract. On the locked public graph, the final Native host API/CLI run passed 19 declarations / 31 expanded cases with zero skips. Unchanged prior 32 declarations / 32 cases compose to 51 distinct declarations / 63 cases; this is not an all-fresh or whole-Logic qualification. The sole review finding has a genuine RED and closed targeted recheck.
+The [controlled public-floor contract](DESIGN.md#controlled-reload-on-the-stable-public-floor) records the earlier dependency selectors and finite qualification scope. The additive API retains the original accountant, proof and STA authority; existing CLI commands keep their legacy contract. On the locked public graph, the final Native host API/CLI run passed 19 declarations / 31 expanded cases with zero skips. Unchanged prior 32 declarations / 32 cases compose to 51 distinct declarations / 63 cases; this is not an all-fresh or whole-Logic qualification. The sole review finding has a genuine RED and closed targeted recheck.
