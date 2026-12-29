@@ -85,11 +85,13 @@ extension TechnologyMappingTests {
         let mapped = result.design
         let expected = mapped.netCount * MemoryLayout<MappedGateNet>.stride
             + mapped.instanceCount * MemoryLayout<MappedGateInstance>.stride
+            // The builder admits one state clock per instance as its capacity bound.
+            + mapped.instanceCount * MemoryLayout<MappedStateClock>.stride
             + mapped.pinConnectionCount * MemoryLayout<MappedNetIndex>.stride
             + mapped.portCount * MemoryLayout<MappedGatePort>.stride
             + mapped.portBitCount * MemoryLayout<MappedNetIndex>.stride
             + (mapped.netCount + mapped.instanceCount) * MemoryLayout<MappedEvaluationStep>.stride
-            + MemoryLayout<(LogicTechnologyLibrary,[MappedGateNet],[MappedGateInstance],[MappedNetIndex],[MappedGatePort],[MappedNetIndex],[MappedEvaluationStep],Int)>.stride
+            + MemoryLayout<(LogicTechnologyLibrary,[MappedGateNet],[MappedGateInstance],[MappedNetIndex],[MappedGatePort],[MappedNetIndex],[MappedEvaluationStep],[MappedStateClock],Int)>.stride
             + source.nodeCount * MemoryLayout<LogicMappingOrigin>.stride
             + MemoryLayout<(BitLogicDesign,MappedGateDesign,LogicMappingStatistics,[LogicMappingOrigin])>.stride
         #expect(context.usage[.managedStorageBytes] == UInt64(expected))
