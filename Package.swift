@@ -8,15 +8,15 @@ let circuiteFoundationDependency: Package.Dependency = .package(
 
 let logicDesignDependency: Package.Dependency = .package(
     url: "https://github.com/1amageek/LogicDesign.git",
-    revision: "9fbffcb1dfbf37517dfc05aa0f37f53c6a5e7659"
+    revision: "2fa6809f5ae3228a87013299cc82f0964b440ce0"
 )
 
 let timingEngineDependency: Package.Dependency = .package(url: "https://github.com/1amageek/TimingEngine.git",
-    revision: "4989f964f1b77cabc89fc090252bb0f6388d4cd9"
+    revision: "47240713861b8711d1e15529139afd32ec3ac707"
 )
 
 let pdkKitDependency: Package.Dependency = .package(url: "https://github.com/1amageek/PDKKit.git",
-    revision: "d5f5200ae49731889072f3a71f4eee4d81ea0f3f"
+    revision: "8879f07079057e24e9e8521ed2c706ccedd877f8"
 )
 
 let package = Package(

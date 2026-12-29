@@ -31,8 +31,8 @@ Exit criteria:
 - LogicEngine owns execution-facing lowering, simulation, synthesis, and their
   typed artifacts.
 - RTLVerificationEngine owns lint, CDC/RDC, and equivalence protocols.
-- Xcircuite owns orchestration, trust gates, persistence, approval, resume, and
-  repair loops.
+- Xcircuite owns orchestration, trust gates, persistence, approval records, and
+  resume.
 - Native implementation, corpus validation, oracle correlation, tool/process
   trust, and release approval are reported separately.
 
@@ -180,8 +180,8 @@ Exit criteria:
 
 - Elaboration, lowering, simulation, synthesis, and equivalence stage executors resolve
   and verify inputs, persist raw/canonical artifacts, and attach provenance.
-- Run manifests, design diffs, review reports, approval, cancellation, resume,
-  and repair-loop handoffs preserve immutable evidence.
+- Run manifests, design diffs, review reports, approval, cancellation, and
+  resume preserve immutable evidence.
 - Logic equivalence resume validates request digest, typed result, evidence,
   acceptance, review, audit, and artifact integrity before reusing a result.
 - Headless integration tests run against the complete dependency graph; the

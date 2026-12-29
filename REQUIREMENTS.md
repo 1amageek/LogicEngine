@@ -33,14 +33,14 @@ Provide independently qualifiable functional simulation and logic synthesis over
   conform directly to their Foundation-refining domain protocols.
 - Integration uses one canonical domain request/result pair per operation;
   Xcircuite does not define parallel request or result types.
-- Diagnostics contain a stable code, severity, affected entity and suggested actions.
+- Diagnostics and typed failures state a stable code or reason, the affected entity, and the applied limit where one was exceeded. They propose no design change, engine, retry or next step; the caller decides those.
 - Unsupported semantics and missing prerequisites produce blocked results.
 - Native and external-tool backends conform to identical request and payload schemas.
 - Execution capability, corpus validation, oracle correlation, process qualification and release approval remain distinct.
 - Native exhaustive finite-state equivalence emits request/report-bound proof
   certificates, counterexamples, and structured limit/timeout/unsupported
   results; it never upgrades bounded traces into an unbounded claim.
-- Xcircuite owns flow construction, artifact persistence, qualification gates, repair loops, approval and resume.
+- Xcircuite owns flow construction, artifact persistence, qualification gates, approval records and resume.
 - The package never imports the Xcircuite runtime or circuit-studio. The
   workspace persistence dependency is restricted to the explicit,
   package-owned flow boundary and never appears in canonical

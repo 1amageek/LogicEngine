@@ -32,7 +32,7 @@ extension NativeLogicSynthesisEngine {
             let result = try await engine.execute(sta)
             try context.checkpoint()
             try Self.validateTiming(result, request: sta, constraints: constraints)
-            return try io.write(LogicRuntimeIO.encode(result), name: "timing-result-v4.json", kind: .report, format: .json, request: request)
+            return try io.write(LogicRuntimeIO.encode(result), name: "timing-result-v5.json", kind: .report, format: .json, request: request)
         } catch { throw LogicRuntimeError.timing(error) }
     }
 
