@@ -12,11 +12,11 @@ let logicDesignDependency: Package.Dependency = .package(
 )
 
 let timingEngineDependency: Package.Dependency = .package(url: "https://github.com/1amageek/TimingEngine.git",
-    revision: "9e12e01d7cc8341c6e99ad6ccd2d46eac715a6c1"
+    revision: "a8560c82e05fbd62ba8a98030b9b2b252d0d686f"
 )
 
 let pdkKitDependency: Package.Dependency = .package(url: "https://github.com/1amageek/PDKKit.git",
-    revision: "a0ff2e828bb3501aee1c55f32fa6cf425deeadf9"
+    revision: "1d0afb63b205e3f643749769de415be702ca908f"
 )
 
 let package = Package(
